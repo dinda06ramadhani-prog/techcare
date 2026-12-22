@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500077143952",
+    "project_id": "techcare-uas-mc-cb98f",
+    "storage_bucket": "techcare-uas-mc-cb98f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500077143952:android:91a5f85af39220780cf515",
+        "android_client_info": {
+          "package_name": "com.example.techcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbDqY8qTfYTrEtyPlDdqIyxCVrQnZd8Bc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
