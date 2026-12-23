@@ -1,17 +1,39 @@
-# techcare
+# TechCare — Sistem Pengaduan Fasilitas Fakultas Teknik UNIS
 
-A new Flutter project.
+Aplikasi mobile berbasis **Flutter + Firebase (Cloud Firestore & Auth)** untuk pelaporan dan tindak lanjut kerusakan fasilitas di **Lantai 3 Fakultas Teknik UNIS**, mendukung peran **Pelapor** dan **Petugas** serta fitur **Mode Offline & Sinkronisasi Otomatis**.
 
-## Getting Started
+## Fitur Utama
+- **Multi-Role Login:** Satu halaman login otomatis mengarahkan ke Beranda Pelapor atau Dashboard Petugas.
+- **Laporan & Bukti Foto:** Pelapor dapat membuat laporan kerusakan dilengkapi foto dari kamera atau galeri (disimpan dalam format Base64).
+- **Mode Offline & Sinkronisasi:** Pelapor tetap dapat login dan menyimpan draf laporan saat tanpa koneksi internet (`SharedPreferences`), serta sinkronisasi otomatis saat kembali online (`reLoginOtomatisDariCache`).
+- **Dashboard & Tindak Lanjut Petugas:** Filter laporan berdasarkan status & kategori, ubah status laporan, catatan/alasan penolakan, dan unggah foto bukti selesai.
 
-This project is a starting point for a Flutter application.
+## Cara Menjalankan Aplikasi
+1. Pastikan **Flutter SDK** sudah terinstal di perangkat.
+2. Clone repositori ini:
+   ```bash
+   git clone [https://github.com/dinda06ramadhani-prog/techcare.git](https://github.com/dinda06ramadhani-prog/techcare.git)
+   cd techcare
+   ```
+3. Unduh seluruh dependensi:
+   ```bash
+   flutter pub get
+   ```
+4. Hubungkan perangkat Android atau jalankan emulator, lalu jalankan aplikasi:
+   ```bash
+   flutter run
+   ```
 
-A few resources to get you started if this is your first Flutter project:
+## Akun Demo untuk Pengujian
+> *Gunakan akun demo di bawah ini untuk mencoba aplikasi:*
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+| Peran | Email | Password |
+| :--- | :--- | :--- |
+| **Pelapor** | `pelapor.demo@unis.ac.id` | `demo123456` |
+| **Petugas** | `petugas.demo@unis.ac.id` | `demo123` |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Anggota Kelompok
+- Julia Nurmawati (2404060001) 
+- Neyna Carissa Iskandar (2404060013)
+- Firda Nur Sopiarahma (2404060017)
+- Dinda Rahmi Ramadhani (2404060019)
